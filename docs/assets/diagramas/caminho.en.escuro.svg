@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" font-family="'Libre Franklin','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" role="img" aria-label="From an idea to a published game, in 8 stages"><defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#eef2ef"/></marker></defs>
+<rect width="1120" height="400" fill="#0f1d1c"/>
+<text x="32" y="42" font-size="23" font-weight="700" fill="#eef2ef">From an idea to a published game, in 8 stages</text>
+<text x="32" y="68" font-size="15" font-weight="400" fill="#a9b8b5">Yellow: a person decides. Red: do not move on until this stretch impresses.</text>
+<rect x="32" y="96" width="230" height="118" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="46" y="124" font-size="17" font-weight="700" fill="#eef2ef">Machine</text>
+<text x="46" y="148" font-size="14" font-weight="400" fill="#a9b8b5">what is missing,</text>
+<text x="46" y="167" font-size="14" font-weight="400" fill="#a9b8b5">nothing installed</text>
+<text x="46" y="186" font-size="14" font-weight="400" fill="#a9b8b5">without asking</text>
+<rect x="307" y="96" width="230" height="118" rx="6" fill="#4d3b0c" stroke="#e9ae28" stroke-width="1.5"/>
+<text x="321" y="124" font-size="17" font-weight="700" fill="#eef2ef">Concept</text>
+<text x="321" y="148" font-size="14" font-weight="400" fill="#a9b8b5">eight images</text>
+<text x="321" y="167" font-size="14" font-weight="400" fill="#a9b8b5">a person</text>
+<text x="321" y="186" font-size="14" font-weight="400" fill="#a9b8b5">approves</text>
+<polyline points="266,155 303,155" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="582" y="96" width="230" height="118" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="596" y="124" font-size="17" font-weight="700" fill="#eef2ef">Package</text>
+<text x="596" y="148" font-size="14" font-weight="400" fill="#a9b8b5">specification,</text>
+<text x="596" y="167" font-size="14" font-weight="400" fill="#a9b8b5">numbers and</text>
+<text x="596" y="186" font-size="14" font-weight="400" fill="#a9b8b5">acceptance tests</text>
+<polyline points="541,155 578,155" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="857" y="96" width="230" height="118" rx="6" fill="#4d3b0c" stroke="#e9ae28" stroke-width="1.5"/>
+<text x="871" y="124" font-size="17" font-weight="700" fill="#eef2ef">Assets</text>
+<text x="871" y="148" font-size="14" font-weight="400" fill="#a9b8b5">three candidates</text>
+<text x="871" y="167" font-size="14" font-weight="400" fill="#a9b8b5">per item, licence</text>
+<text x="871" y="186" font-size="14" font-weight="400" fill="#a9b8b5">checked</text>
+<polyline points="816,155 853,155" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="32" y="256" width="230" height="118" rx="6" fill="#4d1c12" stroke="#ff8a73" stroke-width="1.5"/>
+<text x="46" y="284" font-size="17" font-weight="700" fill="#eef2ef">Milestone A</text>
+<text x="46" y="308" font-size="14" font-weight="400" fill="#a9b8b5">a short stretch,</text>
+<text x="46" y="327" font-size="14" font-weight="400" fill="#a9b8b5">playable, at</text>
+<text x="46" y="346" font-size="14" font-weight="400" fill="#a9b8b5">final quality</text>
+<polyline points="972,214 972,235 147,235 147,252" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="307" y="256" width="230" height="118" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="321" y="284" font-size="17" font-weight="700" fill="#eef2ef">Milestone B</text>
+<text x="321" y="308" font-size="14" font-weight="400" fill="#a9b8b5">the whole match,</text>
+<text x="321" y="327" font-size="14" font-weight="400" fill="#a9b8b5">from menu</text>
+<text x="321" y="346" font-size="14" font-weight="400" fill="#a9b8b5">to result</text>
+<polyline points="266,315 303,315" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="582" y="256" width="230" height="118" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="596" y="284" font-size="17" font-weight="700" fill="#eef2ef">Milestone C</text>
+<text x="596" y="308" font-size="14" font-weight="400" fill="#a9b8b5">finish, phone,</text>
+<text x="596" y="327" font-size="14" font-weight="400" fill="#a9b8b5">fast loading</text>
+<polyline points="541,315 578,315" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="857" y="256" width="230" height="118" rx="6" fill="#4d3b0c" stroke="#e9ae28" stroke-width="1.5"/>
+<text x="871" y="284" font-size="17" font-weight="700" fill="#eef2ef">Live</text>
+<text x="871" y="308" font-size="14" font-weight="400" fill="#a9b8b5">public address,</text>
+<text x="871" y="327" font-size="14" font-weight="400" fill="#a9b8b5">credits,</text>
+<text x="871" y="346" font-size="14" font-weight="400" fill="#a9b8b5">licences</text>
+<polyline points="816,315 853,315" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+</svg>

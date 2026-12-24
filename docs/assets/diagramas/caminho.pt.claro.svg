@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" font-family="'Libre Franklin','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" role="img" aria-label="Da ideia ao jogo no ar, em 8 etapas"><defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#161a1a"/></marker></defs>
+<rect width="1120" height="400" fill="#ffffff"/>
+<text x="32" y="42" font-size="23" font-weight="700" fill="#161a1a">Da ideia ao jogo no ar, em 8 etapas</text>
+<text x="32" y="68" font-size="15" font-weight="400" fill="#4a5453">Amarelo: uma pessoa decide. Vermelho: não siga enquanto este trecho não impressionar.</text>
+<rect x="32" y="96" width="230" height="118" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="46" y="124" font-size="17" font-weight="700" fill="#161a1a">Máquina</text>
+<text x="46" y="148" font-size="14" font-weight="400" fill="#4a5453">o que falta,</text>
+<text x="46" y="167" font-size="14" font-weight="400" fill="#4a5453">sem instalar nada</text>
+<text x="46" y="186" font-size="14" font-weight="400" fill="#4a5453">sem perguntar</text>
+<rect x="307" y="96" width="230" height="118" rx="6" fill="#f6dfa6" stroke="#b07d0c" stroke-width="1.5"/>
+<text x="321" y="124" font-size="17" font-weight="700" fill="#161a1a">Conceito</text>
+<text x="321" y="148" font-size="14" font-weight="400" fill="#4a5453">oito imagens que</text>
+<text x="321" y="167" font-size="14" font-weight="400" fill="#4a5453">uma pessoa</text>
+<text x="321" y="186" font-size="14" font-weight="400" fill="#4a5453">aprova</text>
+<polyline points="266,155 303,155" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="582" y="96" width="230" height="118" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="596" y="124" font-size="17" font-weight="700" fill="#161a1a">Pacote</text>
+<text x="596" y="148" font-size="14" font-weight="400" fill="#4a5453">especificação,</text>
+<text x="596" y="167" font-size="14" font-weight="400" fill="#4a5453">números e testes</text>
+<text x="596" y="186" font-size="14" font-weight="400" fill="#4a5453">de aceite</text>
+<polyline points="541,155 578,155" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="857" y="96" width="230" height="118" rx="6" fill="#f6dfa6" stroke="#b07d0c" stroke-width="1.5"/>
+<text x="871" y="124" font-size="17" font-weight="700" fill="#161a1a">Assets</text>
+<text x="871" y="148" font-size="14" font-weight="400" fill="#4a5453">três candidatos</text>
+<text x="871" y="167" font-size="14" font-weight="400" fill="#4a5453">por item, licença</text>
+<text x="871" y="186" font-size="14" font-weight="400" fill="#4a5453">conferida</text>
+<polyline points="816,155 853,155" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="32" y="256" width="230" height="118" rx="6" fill="#fbdcd5" stroke="#c42f18" stroke-width="1.5"/>
+<text x="46" y="284" font-size="17" font-weight="700" fill="#161a1a">Marco A</text>
+<text x="46" y="308" font-size="14" font-weight="400" fill="#4a5453">um trecho curto,</text>
+<text x="46" y="327" font-size="14" font-weight="400" fill="#4a5453">jogável, na</text>
+<text x="46" y="346" font-size="14" font-weight="400" fill="#4a5453">qualidade final</text>
+<polyline points="972,214 972,235 147,235 147,252" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="307" y="256" width="230" height="118" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="321" y="284" font-size="17" font-weight="700" fill="#161a1a">Marco B</text>
+<text x="321" y="308" font-size="14" font-weight="400" fill="#4a5453">a partida inteira,</text>
+<text x="321" y="327" font-size="14" font-weight="400" fill="#4a5453">do menu</text>
+<text x="321" y="346" font-size="14" font-weight="400" fill="#4a5453">ao resultado</text>
+<polyline points="266,315 303,315" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="582" y="256" width="230" height="118" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="596" y="284" font-size="17" font-weight="700" fill="#161a1a">Marco C</text>
+<text x="596" y="308" font-size="14" font-weight="400" fill="#4a5453">acabamento,</text>
+<text x="596" y="327" font-size="14" font-weight="400" fill="#4a5453">celular, carga</text>
+<text x="596" y="346" font-size="14" font-weight="400" fill="#4a5453">rápida</text>
+<polyline points="541,315 578,315" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<rect x="857" y="256" width="230" height="118" rx="6" fill="#f6dfa6" stroke="#b07d0c" stroke-width="1.5"/>
+<text x="871" y="284" font-size="17" font-weight="700" fill="#161a1a">No ar</text>
+<text x="871" y="308" font-size="14" font-weight="400" fill="#4a5453">endereço público,</text>
+<text x="871" y="327" font-size="14" font-weight="400" fill="#4a5453">créditos,</text>
+<text x="871" y="346" font-size="14" font-weight="400" fill="#4a5453">licenças</text>
+<polyline points="816,315 853,315" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" font-family="'Libre Franklin','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" role="img" aria-label="Two doors for every file"><defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#161a1a"/></marker></defs>
+<rect width="1120" height="400" fill="#ffffff"/>
+<text x="32" y="42" font-size="23" font-weight="700" fill="#161a1a">Two doors for every file</text>
+<text x="32" y="68" font-size="15" font-weight="400" fill="#4a5453">The licence decides the door. A file with no record does not go in.</text>
+<rect x="32" y="170" width="215" height="118" rx="6" fill="#f6dfa6" stroke="#b07d0c" stroke-width="1.5"/>
+<text x="46" y="198" font-size="17" font-weight="700" fill="#161a1a">Record</text>
+<text x="46" y="222" font-size="14" font-weight="400" fill="#4a5453">author, licence,</text>
+<text x="46" y="241" font-size="14" font-weight="400" fill="#4a5453">link and SHA-256</text>
+<text x="46" y="260" font-size="14" font-weight="400" fill="#4a5453">assets.mjs</text>
+<rect x="345" y="96" width="330" height="100" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="359" y="124" font-size="17" font-weight="700" fill="#161a1a">Free to serve loose</text>
+<text x="359" y="148" font-size="14" font-weight="400" fill="#4a5453">CC0, CC BY, OFL, MIT, your own work</text>
+<text x="359" y="167" font-size="14" font-weight="400" fill="#4a5453">CC BY also goes to the credits screen</text>
+<rect x="345" y="262" width="330" height="100" rx="6" fill="#fbdcd5" stroke="#c42f18" stroke-width="1.5"/>
+<text x="359" y="290" font-size="17" font-weight="700" fill="#161a1a">Licensed, never loose</text>
+<text x="359" y="314" font-size="14" font-weight="400" fill="#4a5453">Fab, MetaHuman, Sonniss, Mixamo, mocap</text>
+<text x="359" y="333" font-size="14" font-weight="400" fill="#4a5453">private repository only</text>
+<rect x="770" y="262" width="318" height="100" rx="6" fill="#fbdcd5" stroke="#c42f18" stroke-width="1.5"/>
+<text x="784" y="290" font-size="17" font-weight="700" fill="#161a1a">Encrypted package</text>
+<text x="784" y="314" font-size="14" font-weight="400" fill="#4a5453">.pak, checked file by file</text>
+<text x="784" y="333" font-size="14" font-weight="400" fill="#4a5453">stops casual copying, not a vault</text>
+<rect x="770" y="96" width="318" height="100" rx="6" fill="#f2f6f5" stroke="#b9c8c5" stroke-width="1.5"/>
+<text x="784" y="124" font-size="17" font-weight="700" fill="#161a1a">The game</text>
+<text x="784" y="148" font-size="14" font-weight="400" fill="#4a5453">the check fails on any file</text>
+<text x="784" y="167" font-size="14" font-weight="400" fill="#4a5453">without origin or changed later</text>
+<polyline points="247,210 296,210 296,146 341,146" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<polyline points="247,248 296,248 296,312 341,312" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<polyline points="675,146 766,146" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<polyline points="675,312 766,312" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+<polyline points="929,262 929,200" fill="none" stroke="#161a1a" stroke-width="2" marker-end="url(#s)"/>
+</svg>

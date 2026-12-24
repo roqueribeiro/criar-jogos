@@ -31,7 +31,7 @@ O tamanho exato da Unreal não está na página de requisitos da Epic: o launche
 
 No Mac, o Homebrew vem de https://brew.sh. No Windows, instale o Git primeiro: ele traz o Git Bash, que os comandos desta skill usam. Depois de instalar, feche e abra o terminal.
 
-Os nomes dos pacotes foram conferidos nos catálogos oficiais; os comandos não foram rodados um a um. Se um falhar, use o site do programa.
+Estes comandos rodaram inteiros em Mac e Windows limpos em 24/12/2026, menos o da Unreal e o `xcode-select`. Se um falhar, use o site do programa.
 
 Bibliotecas de Python, num ambiente só do projeto: `python3 -m venv .venv` e `.venv/bin/pip install numpy pillow`. Os scripts de Python rodam com esse Python: `.venv/bin/python scripts/...`. No Windows, `python -m venv .venv`, `.venv\Scripts\pip` e `.venv\Scripts\python`.
 

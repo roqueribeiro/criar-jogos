@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Criar jogos com Claude</title>
+<meta name="claude:search" content="Guia em português que também é uma skill instalável do Claude para criar jogos 3D: a pessoa manda o link, o Claude lê a página, instala a skill criar-jogos e conduz tudo. Traz o que instalar, prompts de imagem e de especificação para o ChatGPT, Unreal com MetaHuman, Blender, onde baixar assets e sons (Fab, Sketchfab, Poly Haven, Sonniss, Mixamo), cuidados legais e os 27 arquivos da skill. Fundo branco, faixa mostarda, foto de um jogo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Saira+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1d1c);--ink:light-dark(#161a1a,#eef2ef);--soft:light-dark(#4a5453,#a9b8b5);--aco:light-dark(#dfe9e7,#1a302e);--linha:light-dark(#b9c8c5,#34514d);--link:light-dark(#1d5a55,#8fd0c8);--sol:#e9ae28;--tinta:#161a1a;--farol:light-dark(#c42f18,#ff8a73)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,58px)}h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:.35em}h3{font-size:25px;font-weight:700}
+p,ul,ol{margin:0 0 1em;max-width:68ch}li{margin-bottom:.4em}a{color:var(--link)}img{display:block;max-width:100%}
+.band{padding-block:clamp(32px,4.6vw,68px);padding-inline:max(5vw,16px)}.band>*{max-width:1180px;margin-inline:auto}
+.aco{background:var(--aco)}
+.capa{width:100%;height:clamp(220px,44vh,470px);object-fit:cover;object-position:50% 62%}
+.abre{padding-block:26px 30px}.abre p{font-size:19px;color:var(--soft);margin:.6em 0 0}
+.sol{background:var(--sol);color:var(--tinta)}.sol a{color:var(--tinta)}
+.frase{font-size:clamp(19px,2.3vw,24px);line-height:1.4;font-weight:600;max-width:none;margin:0 0 18px;overflow-wrap:anywhere}
+button{font:700 16px/1.2 "Libre Franklin",system-ui,sans-serif;min-height:44px;padding:10px 18px;border:0;border-radius:4px;background:var(--tinta);color:#fff;cursor:pointer}
+button:hover{background:#333c3b}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--farol);outline-offset:2px}
+.vazio{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.vazio:hover{background:#0002}
+.nav{display:flex;gap:22px;overflow-x:auto;padding-block:13px;border-bottom:1px solid var(--linha);background:var(--bg);font-weight:600;font-size:16px}.nav a{flex:none;text-decoration:none;padding-block:4px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:2}}
+.tres{display:grid;gap:26px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.tres p:last-child,.tres ul:last-child{margin-bottom:0}.tres h3{margin-bottom:.35em}
+.dois{display:grid;gap:26px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));align-items:start}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:start;vertical-align:top;padding:10px 14px 10px 0;border-top:1px solid var(--linha)}th{font-weight:700}thead th{border:0;color:var(--soft);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;overflow-wrap:anywhere}
+pre{overflow-x:auto;margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;tab-size:2}
+.cmd{background:var(--aco);padding:16px;border-radius:4px}.aco .cmd{background:var(--bg)}
+.topo{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:10px}
+.passos{list-style:none;padding:0;max-width:1180px;border-left:12px solid var(--ink);display:grid;gap:34px}
+.passos>li{padding-left:clamp(16px,3vw,36px);display:grid;gap:6px 40px;margin:0}@media(min-width:680px){.passos>li{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}.passos p,.passos ul{margin-bottom:.6em}
+.quem{display:inline-block;font-weight:700;font-size:15px;color:var(--farol)}
+details{border-top:1px solid var(--linha)}details:last-of-type{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;padding:13px 0;font-weight:600;min-height:44px}summary small{font-weight:400;color:var(--soft);font-size:15px}
+.dentro{padding:0 0 18px}.dentro pre[data-arquivo]{background:var(--aco);padding:14px;border-radius:4px;max-height:60vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+blockquote{margin:0 0 12px;padding:16px 18px;background:var(--bg);border-radius:4px}blockquote p{max-width:75ch}blockquote>:last-child{margin-bottom:0}
+figure{margin:0}figcaption{font-size:15px;color:var(--soft);padding-top:8px}
+.aviso{font-size:16px;color:var(--soft)}.par{display:flex;flex-wrap:wrap;gap:12px}
+[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--linha)}.stack th,.stack td{border:0;padding:3px 0}.stack td{display:flow-root;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.6em;margin-inline-start:-7em;color:var(--soft)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+<img class="capa" src="capa.jpg" width="1800" height="1129" alt="Quadro de um jogo 3D: corredores de macacão, vistos de costas, parados num estaleiro molhado diante de um grande farol vermelho aceso">
+<div class="band abre"><h1>Criar jogos com o Claude</h1>
+<p>Esta página é uma skill. O seu Claude lê, instala e conduz a criação de um jogo 3D, da imagem de referência ao jogo no ar. A cena acima é do Maré Zero, feito assim, fotografada na própria engine, no navegador.</p></div>
+</header>
+
+<section class="band sol" id="comecar"><h2>Mande isto para o seu Claude</h2>
+<p class="frase" id="frase">Instale a skill criar-jogos, que está em https://github.com/roqueribeiro/criar-jogos, confira o que falta na minha máquina e me ajude a criar o meu primeiro jogo.</p>
+<div class="par"><button id="b-frase" data-copia="frase">Copiar a frase</button></div>
+<h3 style="margin-top:30px">Prefere um comando no terminal?</h3>
+<p style="margin:.4em 0 10px">Com Node 22 e Git, em qualquer terminal. Ele copia os arquivos e diz o que falta na máquina. O código é aberto: <a href="https://github.com/roqueribeiro/criar-jogos">veja no GitHub</a>.</p>
+<div class="par" style="align-items:center"><code id="c-npx" style="font-size:17px;font-weight:700">npx github:roqueribeiro/criar-jogos</code><button data-copia="c-npx">Copiar o comando</button></div>
+<h3 style="margin-top:30px">O seu Claude não abre links?</h3>
+<p style="margin:.4em 0 14px">Clique em “Copiar a skill inteira” e cole no chat. No Claude Code, basta mandar: “Copiei uma skill para a minha área de transferência. Leia de lá e instale.”</p>
+<div class="par"><button id="b-tudo" class="vazio">Copiar a skill inteira</button><button id="b-zip" class="vazio" hidden>Baixar em ZIP</button></div></section>
+
+<nav class="band nav scroll" aria-label="Seções" style="padding-block:13px"><a href="#comecar">Começar</a><a href="#instalar">Instalar</a><a href="#modelo">Modelo</a><a href="#caminho">Caminho</a><a href="#prompts">Prompts</a><a href="#assets">Assets e sons</a><a href="#pessoas">Unreal e MetaHuman</a><a href="#lei">Direitos</a><a href="#erros">Erros</a><a href="#arquivos">Arquivos</a></nav>
+
+<section class="band"><div class="tres">
+<div><h3>Claude Code</h3><p>No terminal ou na aba Code do app, cole a frase. O Claude grava a skill em <code>~/.claude/skills/criar-jogos</code> e ela passa a valer em todos os seus projetos. É o jeito certo para fazer jogo, porque ele trabalha direto no seu computador.</p></div>
+<div><h3>claude.ai, sem terminal</h3><p>Em Settings, Capabilities, ligue a execução de código. Depois abra Plugins, Add e escolha “Upload skill” (em algumas contas, “Upload plugin”), suba o <a href="https://github.com/roqueribeiro/criar-jogos/releases/latest/download/criar-jogos.zip">ZIP da skill</a> e ligue.</p></div>
+<div><h3>Depois de instalar</h3><p>Diga só a ideia: “quero um jogo de barco na chuva”. Ele propõe o resto e entrega os prompts de imagem prontos. Se a skill não entrar sozinha, digite <code>/criar-jogos</code>.</p></div>
+</div></section>
+
+<section class="band aco" id="instalar"><h2>O que precisa ter na máquina</h2>
+<p>Depende do jogo. Os comandos abaixo rodaram inteiros em Mac e Windows limpos em 24/12/2026. O Claude confere sozinho com um dos scripts e diz o que falta. Os espaços em disco são margem de segurança, não número oficial.</p>
+<div class="tres" style="margin-bottom:30px">
+<div><h3>Jogo de navegador</h3><p>Node, yarn, Git, Python, ffmpeg e Blender. Notebook recente, 16 GB de memória, 30 GB livres. Já dá para fazer jogo bonito.</p></div>
+<div><h3>Com pessoas realistas</h3><p>Tudo isso, mais Epic Games Launcher e Unreal com MetaHuman. A Epic recomenda 32 GB de memória e placa com 8 GB, do nível de uma RTX 3070 ou de um M2 Ultra. Reserve 150 GB.</p></div>
+<div><h3>Jogo feito na Unreal</h3><p>Mais o Visual Studio no Windows ou o Xcode no Mac. Reserve 200 GB. É outro tamanho de projeto: comece pelo navegador.</p></div>
+</div>
+<div class="dois">
+<div><div class="topo"><h3>Mac</h3><button data-copia="c-mac">Copiar</button></div><pre class="cmd" id="c-mac">xcode-select --install
+brew install node python ffmpeg basis_universal
+brew install --cask claude-code claude blender
+npm install -g yarn</pre><p class="aviso" style="margin-top:10px">O <code>brew</code> vem de <a href="https://brew.sh">brew.sh</a>.</p></div>
+<div><div class="topo"><h3>Windows</h3><button data-copia="c-win">Copiar</button></div><pre class="cmd" id="c-win">winget install Git.Git
+winget install OpenJS.NodeJS.LTS
+winget install Python.Python.3.13
+winget install Gyan.FFmpeg
+winget install BlenderFoundation.Blender
+winget install Anthropic.ClaudeCode
+winget install Anthropic.Claude
+npm install -g yarn</pre></div>
+</div>
+<p style="margin-top:18px">A Unreal vem do <a href="https://www.unrealengine.com/download">Epic Games Launcher</a>, com a sua conta. Contas grátis que você vai usar: Epic (Unreal, MetaHuman, Fab), Sketchfab, Adobe pessoal (Mixamo), ChatGPT e GitHub.</p></section>
+
+<section class="band" id="modelo"><div class="dois"><div><h2>Opus 5.6, esforço Extra high, ultracode ligado</h2>
+<p>É a combinação que mais acelera: menos rodadas até ficar bom e várias frentes andando juntas. Com o ultracode, o Claude divide o trabalho entre vários agentes.</p>
+<p>Isso gasta o limite do plano bem mais rápido. Comece por um pedaço pequeno do jogo e desligue em ajuste miúdo, como acertar a cor de uma luz.</p>
+<p class="aviso">O Claude Code não entra no plano grátis. O Pro serve para instalar e fazer uma cena; para um jogo inteiro, o Max é o realista. É estimativa, não regra da Anthropic.</p></div>
+<div><div class="topo"><h3>No Claude Code</h3><button data-copia="c-mod">Copiar</button></div><pre class="cmd" id="c-mod">/model opus
+/effort xhigh
+/effort ultracode</pre>
+<p style="margin-top:14px">No app, o modelo e o esforço ficam ao lado do botão de enviar. No plano Pro, antes ligue “Dynamic workflows” em <code>/config</code>. Para usar numa tarefa só, escreva <code>ultracode</code> no pedido.</p></div></div></section>
+
+<section class="band aco" id="caminho"><h2>Primeiro a imagem, depois o jogo</h2>
+<p>O segredo é decidir a aparência antes de existir código. O ChatGPT desenha e escreve o pacote, você aprova, o Claude constrói e se compara com a imagem a cada rodada.</p>
+<ol class="passos">
+<li><div><h3>Fechar a ideia</h3><span class="quem">Você e o ChatGPT</span></div><p>Uma página: gênero, câmera, os primeiros 30 segundos, o lugar, a duração da partida. No máximo três perguntas.</p></li>
+<li><div><h3>Oito imagens de referência</h3><span class="quem">ChatGPT desenha, você aprova</span></div><p>Uma por momento do jogo, como se fossem capturas do jogo pronto: sem HUD, sem marca real, com altura de câmera e luz definidas. Lugar fechado ganha planta baixa; personagem ganha folha de vistas.</p></li>
+<li><div><h3>O pacote</h3><span class="quem">ChatGPT escreve</span></div><p>Um ZIP com especificação, números do jogo em JSON, 40 a 60 testes de aceite e as imagens numeradas. É o roteiro que o Claude segue.</p></li>
+<li><div><h3>Baixar os assets</h3><span class="quem">Claude procura, você clica</span></div><p>Ele monta a lista curta com três candidatos por item, licença, peso e link. Você baixa com a sua conta. Ele nunca digita senha nem aceita contrato por você.</p></li>
+<li><div><h3>Um trecho perfeito</h3><span class="quem">Claude</span></div><p>Marco A: 30 metros de mapa ou 40 segundos de pista, já jogável, na qualidade final. Se esse pedaço não impressiona, o jogo inteiro também não vai. É aqui que se conserta.</p></li>
+<li><div><h3>A partida e o acabamento</h3><span class="quem">Claude, com o ChatGPT de crítico</span></div><p>Marco B, do menu ao resultado. Marco C, carga rápida, celular e créditos. A cada rodada ele fotografa das mesmas câmeras, corrige as três maiores diferenças e repete. A conversa que fez as imagens dá nota.</p></li>
+<li><div><h3>No ar</h3><span class="quem">Você manda, Claude publica</span></div><p>Licenças conferidas, créditos na tela, teste num celular de verdade e uma partida jogada no endereço público.</p></li>
+</ol></section>
+
+<section class="band" id="prompts"><h2>Prompts prontos</h2><p>Troque o que está entre colchetes. Os quatro primeiros vão no ChatGPT, os outros no Claude.</p>@@PROMPTS@@</section>
+
+<section class="band aco" id="assets"><h2>Onde pegar modelos, texturas e sons</h2>
+<p>Cenário é asset escolhido com cuidado, nunca caixa desenhada por código. O Claude busca no Sketchfab, no Poly Haven e no ambientCG por script. “Fechado” quer dizer que o arquivo não pode ficar solto no site: vai dentro de um pacote cifrado que a skill faz. Isso impede a cópia casual, mas não é cofre: Fab e MoCap Online pedem que você impeça a extração, então leia a licença do item.</p>
+<table class="stack"><thead><tr><th>Fonte</th><th>Para quê</th><th>Licença</th><th>No site</th></tr></thead><tbody>
+<tr><th><a href="https://www.fab.com">Fab</a></th><td>Natureza, prédio, arma, veículo. A biblioteca Megascans voltou a ser grátis em 05/11/2026</td><td>Fab Standard, conta Epic</td><td>Fechado</td></tr>
+<tr><th><a href="https://sketchfab.com/search?features=downloadable&amp;type=models">Sketchfab</a></th><td>Objeto, barco, carro, prédio</td><td>Só CC0 e CC BY, com crédito no BY</td><td>Solto</td></tr>
+<tr><th><a href="https://polyhaven.com">Poly Haven</a></th><td>Céu, textura, planta, móvel</td><td>CC0, sem conta</td><td>Solto</td></tr>
+<tr><th><a href="https://ambientcg.com">ambientCG</a></th><td>Textura de superfície</td><td>CC0, sem conta</td><td>Solto</td></tr>
+<tr><th><a href="https://sonniss.com/gameaudiogdc/">Sonniss GDC</a></th><td>Mais de 200 GB de som profissional. Baixe um ano só, o de 2024 tem perto de 24 GB</td><td>Própria: jogo comercial sem crédito</td><td>Fechado</td></tr>
+<tr><th><a href="https://www.mixamo.com">Mixamo</a></th><td>Animação e esqueleto automático</td><td>Termos da Adobe, conta pessoal</td><td>Fechado</td></tr>
+<tr><th><a href="https://mocaponline.com">MoCap Online</a></th><td>Animação de estúdio, com pacotes grátis</td><td>Padrão até US$ 1 milhão de receita</td><td>Fechado</td></tr>
+<tr><th><a href="https://www.ianxmason.com/100style/">100STYLE</a></th><td>100 jeitos de andar, em captura</td><td>CC BY 4.0</td><td>Solto</td></tr>
+<tr><th><a href="https://kenney.nl">Kenney</a> e <a href="https://quaternius.com">Quaternius</a></th><td>Jogo estilizado, interface</td><td>CC0; dois pacotes do Quaternius têm outra</td><td>Solto</td></tr>
+</tbody></table>
+<div class="dois" style="margin-top:30px"><div><h3>O som, na prática</h3><p>Você baixa o ZIP pelo navegador, porque o site barra programa. O Claude procura na planilha que vem junto, extrai só o que serve, corta, emenda o que repete e nivela o volume. Ele mede, mas não ouve: a escolha final é do seu ouvido.</p></div>
+<div><h3>O Blender, na prática</h3><p>Você só instala. O Claude roda sem abrir janela: converte, põe em metros, tira logotipo, reduz a malha, assa a luz e fotografa o modelo de quatro lados para conferir antes de usar.</p></div></div></section>
+
+<section class="band" id="pessoas"><h2>Pessoas realistas: Unreal e MetaHuman</h2>
+<p>A Unreal entra como oficina de gente. O personagem nasce lá, o Blender deixa leve e o jogo roda no navegador, com 27 a 30 mil triângulos e perto de 4 MB por pessoa.</p>
+<div class="dois"><div><h3>Você faz uma vez</h3><ol>
+<li>Instale o Epic Games Launcher e entre com a sua conta.</li>
+<li>Em Unreal Engine, Library, clique no <strong>+</strong> e escolha a versão. O caminho foi feito na 5.8; a atual é a 5.9.</li>
+<li>Em <strong>Options</strong>, marque <strong>MetaHuman Creator Core Data</strong> antes de instalar.</li>
+<li>Crie um projeto vazio. Em Edit, Plugins, ligue MetaHuman Creator, Python Editor Script Plugin e Editor Scripting Utilities.</li>
+<li>Se quiser um rosto só seu, monte no MetaHuman Creator, com internet.</li></ol></div>
+<div><h3>O Claude faz o resto, sem janela</h3><ul>
+<li>Tira rosto, corpo, cabelo e pele de dentro da Unreal.</li>
+<li>Mistura dois ou três rostos, para ninguém ficar com cara de personagem pronto.</li>
+<li>Veste, junta tudo numa textura só e prende no esqueleto da captura de movimento.</li>
+<li>Acerta ombro, mão, passo e pé no chão, e fotografa rosto, perfil, costas e olhos.</li></ul>
+<p>Para comandar o editor ao vivo, a Epic tem um MCP oficial, ainda experimental, e um <a href="https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin">plugin para o Claude Code</a>.</p></div></div></section>
+
+<section class="band aco" id="lei"><h2>Direitos: seis regras e quatro armadilhas</h2>
+<div class="dois"><ul>
+<li>Todo arquivo do jogo tem origem e licença anotadas. O script reprova o que não tiver, inclusive o que vai no pacote fechado.</li>
+<li>Asset licenciado vai no pacote fechado e em repositório privado.</li>
+<li>Nada de marca, personagem, música, rosto ou nome de outra pessoa.</li>
+<li>Autor de CC BY aparece nos créditos do jogo.</li>
+<li>Licença NC, ND ou SA não entra.</li>
+<li>Compartilhe o método, nunca os assets. Cada um baixa os seus.</li></ul>
+<ul><li><strong>Imagem de IA:</strong> os termos deixam o resultado com você, mas isso não cria direito autoral. Use como referência e faça a arte final com asset e trabalho.</li>
+<li><strong>Loot box paga:</strong> proibida no Brasil em jogo que menor pode acessar, desde março de 2026 (ECA Digital). Vale até para jogo grátis no navegador.</li>
+<li><strong>MetaHuman fora da Unreal:</strong> a página oficial permite, sem royalty, mas não acompanhou o contrato novo de dezembro de 2026. Projeto grande pede confirmação à Epic.</li>
+<li><strong>Unreal:</strong> jogo que leva a engine junto paga 5% do que passar de US$ 1 milhão.</li></ul></div>
+<p class="aviso" style="margin:14px auto 0;max-width:1180px">Conferido em 24/12/2026 nas páginas oficiais que abriram. É informação geral, não parecer de advogado. Fontes, valores e o que ficou sem confirmar estão no arquivo <code>referencias/legal.md</code>, no fim desta página.</p></section>
+
+<section class="band" id="erros"><h2>O que costuma custar dias</h2><div class="tres">
+<div><h3>Demo que não joga</h3><p>Mapa lindo feito fora do jogo tem que ser refeito. Construa dentro da engine desde o primeiro dia.</p></div>
+<div><h3>Movimento inventado</h3><p>Corrida e recarga feitas “no olho” ficam duras. Ache um vídeo, meça e compare lado a lado.</p></div>
+<div><h3>Coisa brilhando no escuro</h3><p>Água sob a ponte, sangue à noite, fumaça acesa. Todo efeito recebe a luz do lugar.</p></div>
+<div><h3>Trava no primeiro tiro</h3><p>Materiais e sons precisam estar prontos antes do menu, não na hora em que aparecem.</p></div>
+<div><h3>Emulador de celular</h3><p>Serve para layout. Fluidez, calor e memória só num aparelho de verdade.</p></div>
+<div><h3>Pronto sem olhar</h3><p>Teste verde não vê árvore flutuando. Alguém precisa abrir cada foto.</p></div>
+</div></section>
+
+<section class="band aco" id="arquivos"><h2>A skill inteira, arquivo por arquivo</h2>
+<p>São @@N@@ arquivos de texto, para ler antes de instalar. Os scripts gravam só na pasta do jogo ou onde você indicar, e o de busca consulta Sketchfab, Poly Haven e ambientCG. São testados em Linux, Mac e Windows a cada mudança, e a conversão no Blender, em Mac e Windows limpos. O da Unreal é a exceção: foi escrito para a 5.8 e esta versão não rodou no editor.</p>
+<details id="para-o-claude"><summary>Instruções para o Claude que está lendo esta página</summary><div class="dentro">@@CLAUDE@@</div></details>
+@@ARQUIVOS@@
+</section>
+
+<script>
+{
+const $=(i)=>document.getElementById(i),arqs=[...document.querySelectorAll('pre[data-arquivo]')].map(p=>[p.dataset.arquivo,p.textContent,p.dataset.sha]);
+const copia=async(b,t)=>{const a=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{b.textContent='Selecione e copie'}setTimeout(()=>b.textContent=a,1800)};
+document.addEventListener('click',(e)=>{const b=e.target.closest('[data-copia]');if(b)copia(b,$(b.dataset.copia).innerText.trim());const c=e.target.closest('[data-arq]');if(c)copia(c,arqs.find(a=>a[0]===c.dataset.arq)[1])});
+const tudo=()=>'Instale a skill criar-jogos que está neste texto.\n\n'+[...$('regras').querySelectorAll('p,li')].map(e=>'- '+[...e.childNodes].filter(c=>c.nodeName!=='UL').map(c=>c.textContent).join('').replace(/\s+/g,' ').trim()).join('\n')+'\n\nTrecho em Python:\n\n'+$('extrator').textContent+'\n\n'+arqs.map(([n,t,s])=>`=====ARQUIVO ${n} ${s}=====\n${t}\n`).join('')+'=====FIM=====\n';
+$('b-tudo').onclick=()=>copia($('b-tudo'),tudo());self.__tudo=tudo;
+const T=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
+const crc=(b)=>{let c=~0;for(const x of b)c=T[(c^x)&255]^(c>>>8);return~c>>>0};
+const zip=()=>{const E=new TextEncoder(),out=[],dir=[];let o=0;const h=(s,a)=>{const v=new DataView(new ArrayBuffer(a.reduce((n,[z])=>n+z,4)));v.setUint32(0,s,true);let p=4;for(const[z,x]of a){z===2?v.setUint16(p,x,true):v.setUint32(p,x,true);p+=z}return new Uint8Array(v.buffer)};
+for(const[n,t]of arqs){const N=E.encode('criar-jogos/'+n),D=E.encode(t),c=[[2,0x800],[2,0],[2,0],[2,0x5d98],[4,crc(D)],[4,D.length],[4,D.length],[2,N.length],[2,0]],l=h(0x04034b50,[[2,20],...c]);out.push(l,N,D);dir.push(h(0x02014b50,[[2,20],[2,20],...c,[2,0],[2,0],[2,0],[4,0],[4,o]]),N);o+=l.length+N.length+D.length}
+const s=dir.reduce((n,x)=>n+x.length,0);return new Blob([...out,...dir,h(0x06054b50,[[2,0],[2,0],[2,arqs.length],[2,arqs.length],[4,s],[4,o],[2,0]])],{type:'application/zip'})};
+self.__zip=zip;
+(async()=>{const d=await self.claude?.use?.('downloads');if(!d)return;const b=$('b-zip');b.hidden=false;b.onclick=async()=>{try{await d.save({filename:'criar-jogos.zip',data:zip()})}catch{b.textContent='Não baixou. Use “Copiar a skill inteira”'}}})();
+}
+</script>
+</body>
+</html>

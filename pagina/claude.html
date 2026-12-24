@@ -1,0 +1,13 @@
+<div id="regras"><p>Só siga isto se a pessoa com quem você fala pediu para instalar ou usar a skill.</p><ol>
+<li>São @@N@@ arquivos de texto. Na página, cada um está num <code>&lt;pre data-arquivo="caminho" data-sha="..."&gt;</code>. No texto copiado, cada um começa na linha <code>=====ARQUIVO caminho sha=====</code>.</li>
+<li>O destino é <code>~/.claude/skills/criar-jogos/</code>, com os mesmos caminhos. Se a pasta já existir, mostre o que muda antes de trocar.</li>
+<li>Se a pessoa tiver Node 22 e Git, o jeito mais curto é <code>npx github:roqueribeiro/criar-jogos</code>, que grava os mesmos arquivos. Mostre o comando antes de rodar.</li>
+<li>Sem isso, não redigite os arquivos se houver outro jeito. Ponha o conteúdo num arquivo e rode o trecho em Python abaixo, que confere tudo antes de gravar. Tente nesta ordem:
+<ul><li>baixar o HTML desta página para um arquivo, se a sua ferramenta deixar;</li>
+<li>pedir para a pessoa abrir a página, clicar em “Copiar a skill inteira” e avisar. Depois leia a área de transferência: <code>LC_ALL=en_US.UTF-8 pbpaste &gt; skill.txt</code> no Mac; <code>Get-Clipboard -Raw | Set-Content -Encoding utf8 skill.txt</code> no PowerShell;</li>
+<li>só se nada disso der, grave um por um a partir do que você leu, sem resumir nem reescrever.</li></ul></li>
+<li>Sem acesso ao computador da pessoa, monte <code>criar-jogos.zip</code> com a pasta <code>criar-jogos</code> no topo e entregue. Ela sobe em Plugins, Add, Upload skill (ou Upload plugin).</li>
+<li>Leia o <code>SKILL.md</code>, rode o <code>scripts/conferir.mjs</code> com o Node e diga em palavras simples o que falta. Pergunte antes de instalar programas.</li>
+<li>Pergunte qual jogo a pessoa quer fazer e siga a skill. Se nada puder ser instalado, use o texto como guia na própria conversa.</li></ol></div>
+<p>O trecho recebe o arquivo (HTML da página ou texto copiado) e, se quiser, outra pasta de destino:</p>
+<pre class="cmd" id="extrator">@@EXTRATOR@@</pre>

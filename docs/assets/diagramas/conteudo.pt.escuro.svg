@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380" font-family="'Libre Franklin','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif" role="img" aria-label="O que o Claude lê, e quando"><defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#eef2ef"/></marker></defs>
+<rect width="1120" height="380" fill="#0f1d1c"/>
+<text x="32" y="42" font-size="23" font-weight="700" fill="#eef2ef">O que o Claude lê, e quando</text>
+<text x="32" y="68" font-size="15" font-weight="400" fill="#a9b8b5">Só o SKILL.md é lido sempre. O resto é aberto quando a etapa chega.</text>
+<rect x="32" y="160" width="250" height="118" rx="6" fill="#4d3b0c" stroke="#e9ae28" stroke-width="1.5"/>
+<text x="46" y="188" font-size="17" font-weight="700" fill="#eef2ef">SKILL.md</text>
+<text x="46" y="212" font-size="14" font-weight="400" fill="#a9b8b5">9 regras, o caminho</text>
+<text x="46" y="231" font-size="14" font-weight="400" fill="#a9b8b5">e o ritmo de trabalho</text>
+<rect x="400" y="96" width="688" height="74" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="414" y="124" font-size="17" font-weight="700" fill="#eef2ef">referencias/  12</text>
+<text x="414" y="148" font-size="14" font-weight="400" fill="#a9b8b5">capítulos: conceito, assets, Blender, pessoas, movimento, som, gráficos, direitos...</text>
+<polyline points="282,219 340,219 340,133 396,133" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="400" y="186" width="688" height="74" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="414" y="214" font-size="17" font-weight="700" fill="#eef2ef">modelos/  5</text>
+<text x="414" y="238" font-size="14" font-weight="400" fill="#a9b8b5">modelos: prompts, especificação, testes de aceite, progresso</text>
+<polyline points="282,219 340,219 340,223 396,223" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+<rect x="400" y="276" width="688" height="74" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
+<text x="414" y="304" font-size="17" font-weight="700" fill="#eef2ef">scripts/  9</text>
+<text x="414" y="328" font-size="14" font-weight="400" fill="#a9b8b5">scripts: medem, convertem, registram e reprovam</text>
+<polyline points="282,219 340,219 340,313 396,313" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
+</svg>

@@ -1,0 +1,29 @@
+# Tag vX.Y.Z vira release com o ZIP do claude.ai e as notas do CHANGELOG.
+name: release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: A tag bate com a versão
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+      - run: yarn -s conferir
+      - run: yarn -s zip
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk '/^## /{n++} n==1 && !/^## /' CHANGELOG.md > notas.md
+          gh release create "$GITHUB_REF_NAME" dist/criar-jogos.zip --title "$GITHUB_REF_NAME" --notes-file notas.md --verify-tag
