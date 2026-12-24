@@ -1,0 +1,18 @@
+{
+  "name": "criar-jogos",
+  "version": "1.0.0",
+  "description": "Skill do Claude para criar jogos 3D, da imagem de referência ao jogo publicado.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:roqueribeiro/criar-jogos",
+  "bin": { "criar-jogos": "instalar.mjs" },
+  "files": ["instalar.mjs", "skills", ".claude-plugin", "README.md", "README.pt-BR.md", "LICENSE"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test testes/*.test.mjs",
+    "conferir": "node ferramentas/conferir-repo.mjs && node ferramentas/gerar-diagramas.mjs --check",
+    "diagramas": "node ferramentas/gerar-diagramas.mjs",
+    "zip": "node ferramentas/fazer-zip.mjs"
+  },
+  "devDependencies": { "playwright": "1.66.1" }
+}

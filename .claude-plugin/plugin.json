@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "criar-jogos",
+  "displayName": "Criar jogos",
+  "version": "1.0.0",
+  "description": "Creates 3D games end to end, from the reference image to the published game: browser games with three.js, realistic people with Unreal and MetaHuman, Blender without a window, licensed assets, sound, visual checks and copyright. The text is in Brazilian Portuguese; Claude answers in the user's language.",
+  "author": { "name": "criar-jogos contributors" },
+  "homepage": "https://github.com/roqueribeiro/criar-jogos",
+  "repository": "https://github.com/roqueribeiro/criar-jogos",
+  "license": "MIT",
+  "keywords": ["game", "threejs", "webgpu", "blender", "unreal-engine", "metahuman", "assets", "skill"]
+}

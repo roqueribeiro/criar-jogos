@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "criar-jogos",
+  "owner": { "name": "criar-jogos contributors" },
+  "metadata": { "description": "A Claude skill that builds 3D games from a reference image to the published game." },
+  "plugins": [
+    { "name": "criar-jogos", "source": "./", "description": "Creates 3D games end to end: concept, assets, Unreal and MetaHuman, Blender, sound, visual checks, licences and publishing.", "category": "development", "tags": ["game", "3d", "threejs", "blender", "unreal"] }
+  ]
+}

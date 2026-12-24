@@ -1,0 +1,54 @@
+# Testes em máquina limpa nos três sistemas, só com leitura e sem segredo.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: numpy, Pillow e ffmpeg
+        run: |
+          python -m pip install --quiet numpy pillow imageio-ffmpeg
+          python -c "import imageio_ffmpeg, pathlib, shutil, sys; d = pathlib.Path('.ffmpeg'); d.mkdir(); shutil.copy(imageio_ffmpeg.get_ffmpeg_exe(), d / ('ffmpeg.exe' if sys.platform == 'win32' else 'ffmpeg')); print(d.resolve())" >> "$GITHUB_PATH"
+      - name: Playwright com Chromium
+        run: |
+          yarn install --frozen-lockfile
+          yarn playwright install ${{ runner.os == 'Linux' && '--with-deps' || '' }} chromium
+      - name: Testes
+        env:
+          EXIGE_TUDO: '1'
+          PYTHON: python
+        run: yarn -s test
+
+  documentacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Links, pares em português, referência, dado pessoal e diagramas
+        run: yarn -s conferir

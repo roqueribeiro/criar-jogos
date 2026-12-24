@@ -1,0 +1,83 @@
+# Roda, em Mac e Windows limpos, os comandos de instalação que a skill manda a pessoa usar,
+# e depois o Blender de verdade. Uma vez por mês, porque os catálogos mudam sem avisar.
+name: instalacao
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 3 * *'
+  push:
+    branches: [main]
+    paths:
+      - skills/criar-jogos/referencias/instalacao.md
+      - skills/criar-jogos/scripts/blender_glb.py
+      - skills/criar-jogos/scripts/conferir.mjs
+      - skills/criar-jogos/scripts/buscar.mjs
+      - testes/blender.test.mjs
+      - ferramentas/comandos-de-instalacao.mjs
+      - .github/workflows/instalacao.yml
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Comandos da documentação
+        run: |
+          node ferramentas/comandos-de-instalacao.mjs mac > comandos.txt
+          while read -r c; do echo "::group::$c"; eval "$c" < /dev/null || { echo "::error::falhou: $c"; exit 1; }; echo "::endgroup::"; done < comandos.txt
+      - name: A conferência da skill reconhece tudo
+        run: |
+          python3 -m venv .venv && .venv/bin/pip install --quiet numpy pillow
+          node skills/criar-jogos/scripts/conferir.mjs
+      - name: Blender pela linha de comando da skill
+        env:
+          EXIGE_BLENDER: '1'
+        run: node --test testes/blender.test.mjs
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Comandos da documentação
+        shell: pwsh
+        run: |
+          foreach ($c in (node ferramentas/comandos-de-instalacao.mjs windows)) {
+            Write-Host "::group::$c"
+            if ($c.StartsWith('winget')) { $c += ' --exact --accept-source-agreements --accept-package-agreements --disable-interactivity' }
+            Invoke-Expression $c
+            # -1978335189: já instalado e sem versão mais nova
+            if ($LASTEXITCODE -notin 0, -1978335189) { Write-Host "::error::falhou ($LASTEXITCODE): $c"; exit 1 }
+            Write-Host "::endgroup::"
+          }
+          # Terminal novo: o PATH que os instaladores gravaram no sistema
+          $novo = [Environment]::GetEnvironmentVariable('Path', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('Path', 'User')
+          "PATH=$novo;$env:PATH" | Out-File -Append $env:GITHUB_ENV
+      - name: A conferência da skill reconhece tudo
+        shell: pwsh
+        run: |
+          python -m venv .venv; .venv\Scripts\pip install --quiet numpy pillow
+          node skills/criar-jogos/scripts/conferir.mjs
+      - name: Blender pela linha de comando da skill
+        shell: pwsh
+        env:
+          EXIGE_BLENDER: '1'
+        run: |
+          $env:BLENDER = (Get-ChildItem 'C:\Program Files\Blender Foundation' -Recurse -Filter blender.exe | Select-Object -First 1).FullName
+          node --test testes/blender.test.mjs
+
+  acervos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Sketchfab, Poly Haven e ambientCG ainda respondem
+        run: |
+          node skills/criar-jogos/scripts/buscar.mjs "wood" | tee saida.txt
+          ! grep -q "fora do ar ou mudou a API" saida.txt
+          grep -q "polyhaven.com/a/" saida.txt && grep -q "sketchfab.com/3d-models" saida.txt
