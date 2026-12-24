@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/roqueribeiro/criar-jogos/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/roqueribeiro/criar-jogos/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/roqueribeiro/criar-jogos/actions/workflows/instalacao.yml"><img alt="Install commands" src="https://github.com/roqueribeiro/criar-jogos/actions/workflows/instalacao.yml/badge.svg"></a>
-  <a href="https://github.com/roqueribeiro/criar-jogos/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/tag/roqueribeiro/criar-jogos?label=version&sort=semver&color=b07d0c"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/github/package-json/v/roqueribeiro/criar-jogos?label=version&color=b07d0c"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-16a34a"></a>
   <img alt="Linux, macOS and Windows" src="https://img.shields.io/badge/os-Linux%20%C2%B7%20macOS%20%C2%B7%20Windows-1d5a55">
 </p>
@@ -54,7 +54,7 @@ It copies 27 text files to `~/.claude/skills/criar-jogos` and lists what is miss
 Other ways in:
 
 - **Let Claude do it.** Paste in Claude Code: *"Install the skill from https://github.com/roqueribeiro/criar-jogos and help me create my first game"*.
-- **claude.ai, no terminal.** Download [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/releases/latest/download/criar-jogos.zip) and upload it under Plugins, Add.
+- **claude.ai, no terminal.** Download [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/raw/main/criar-jogos.zip) and upload it under Plugins, Add.
 - **As a plugin.** `/plugin marketplace add roqueribeiro/criar-jogos`, then `/plugin install criar-jogos@criar-jogos`.
 
 The best results came with Opus 5.6, effort Extra high and ultracode on. That uses up a plan's limit much faster; [GETTING-STARTED](docs/GETTING-STARTED.md#2-choose-the-model) says when it pays off.

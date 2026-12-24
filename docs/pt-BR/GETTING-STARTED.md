@@ -14,7 +14,7 @@ npx github:roqueribeiro/criar-jogos
 
 No fim ele mostra o que a sua máquina tem e o que falta. Rode de novo para atualizar; se você mudou algum arquivo, a pasta antiga fica guardada em `~/.claude/criar-jogos-copias`.
 
-Sem terminal? Baixe o [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/releases/latest/download/criar-jogos.zip), ligue a execução de código no claude.ai em Settings, Capabilities, e suba o ZIP em Plugins, Add. No navegador o Claude planeja e escreve, mas construir e testar um jogo pede o Claude Code no seu computador.
+Sem terminal? Baixe o [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/raw/main/criar-jogos.zip), ligue a execução de código no claude.ai em Settings, Capabilities, e suba o ZIP em Plugins, Add. No navegador o Claude planeja e escreve, mas construir e testar um jogo pede o Claude Code no seu computador.
 
 ## 2. Escolha o modelo
 

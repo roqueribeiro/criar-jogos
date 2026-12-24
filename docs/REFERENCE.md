@@ -146,5 +146,5 @@ The game exposes `window.__jogo` with `pronto` (true when the scene is ready), `
 | `yarn test` | runs the tests; without a program, that test is skipped |
 | `yarn conferir` | links, pairs, reference, version, personal data and diagrams |
 | `yarn diagramas` | draws the diagrams again |
-| `yarn zip` | builds `dist/criar-jogos.zip` |
+| `yarn zip` | builds `criar-jogos.zip`; run it after any change to the skill |
 | `python pagina/montar.py` | builds the web page in `dist/pagina` |

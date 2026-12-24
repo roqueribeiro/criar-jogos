@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Monta dist/criar-jogos.zip, com a pasta criar-jogos no topo, para subir no claude.ai. Sem dependência e sempre igual byte a byte.
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+// Monta criar-jogos.zip na raiz, com a pasta criar-jogos no topo, para subir no claude.ai. Ele vai junto no commit, e um teste reprova quando fica velho.
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { crc32, deflateRawSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
@@ -17,5 +17,5 @@ for (const f of lista(origem)) {
   o += cab.length + nome.length + z.length; n += 1;
 }
 const idx = Buffer.concat(indice), zip = Buffer.concat([...corpo, idx, campo([4, 0x06054b50], [2, 0], [2, 0], [2, n], [2, n], [4, idx.length], [4, o], [2, 0])]);
-mkdirSync(path.join(raiz, 'dist'), { recursive: true }); writeFileSync(path.join(raiz, 'dist/criar-jogos.zip'), zip);
-console.log(`dist/criar-jogos.zip: ${n} arquivos, ${(zip.length / 1024).toFixed(0)} KB`);
+writeFileSync(path.join(raiz, 'criar-jogos.zip'), zip);
+console.log(`criar-jogos.zip: ${n} arquivos, ${(zip.length / 1024).toFixed(0)} KB`);

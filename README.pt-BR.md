@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/roqueribeiro/criar-jogos/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/roqueribeiro/criar-jogos/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/roqueribeiro/criar-jogos/actions/workflows/instalacao.yml"><img alt="Comandos de instalação" src="https://github.com/roqueribeiro/criar-jogos/actions/workflows/instalacao.yml/badge.svg"></a>
-  <a href="https://github.com/roqueribeiro/criar-jogos/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/tag/roqueribeiro/criar-jogos?label=vers%C3%A3o&sort=semver&color=b07d0c"></a>
+  <a href="CHANGELOG.md"><img alt="Versão" src="https://img.shields.io/github/package-json/v/roqueribeiro/criar-jogos?label=vers%C3%A3o&color=b07d0c"></a>
   <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-16a34a"></a>
   <img alt="Linux, macOS e Windows" src="https://img.shields.io/badge/sistemas-Linux%20%C2%B7%20macOS%20%C2%B7%20Windows-1d5a55">
 </p>
@@ -54,7 +54,7 @@ Ele copia 27 arquivos de texto para `~/.claude/skills/criar-jogos` e lista o que
 Outros caminhos:
 
 - **Deixe o Claude fazer.** Cole no Claude Code: *"Instale a skill de https://github.com/roqueribeiro/criar-jogos e me ajude a criar o meu primeiro jogo"*.
-- **claude.ai, sem terminal.** Baixe o [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/releases/latest/download/criar-jogos.zip) e suba em Plugins, Add.
+- **claude.ai, sem terminal.** Baixe o [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/raw/main/criar-jogos.zip) e suba em Plugins, Add.
 - **Como plugin.** `/plugin marketplace add roqueribeiro/criar-jogos` e depois `/plugin install criar-jogos@criar-jogos`.
 
 Os melhores resultados vieram com Opus 5.6, esforço Extra high e ultracode ligado. Isso gasta o limite do plano bem mais rápido; o [GETTING-STARTED](docs/pt-BR/GETTING-STARTED.md#2-escolha-o-modelo) diz quando compensa.

@@ -14,7 +14,7 @@ npx github:roqueribeiro/criar-jogos
 
 At the end it prints what your machine has and what is missing. Run it again to update; if you changed a file, the old folder is kept in `~/.claude/criar-jogos-copias`.
 
-No terminal? Download [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/releases/latest/download/criar-jogos.zip), turn on code execution in claude.ai under Settings, Capabilities, and upload the ZIP under Plugins, Add. In the browser Claude can plan and write, but building and testing a game needs Claude Code on your computer.
+No terminal? Download [criar-jogos.zip](https://github.com/roqueribeiro/criar-jogos/raw/main/criar-jogos.zip), turn on code execution in claude.ai under Settings, Capabilities, and upload the ZIP under Plugins, Add. In the browser Claude can plan and write, but building and testing a game needs Claude Code on your computer.
 
 ## 2. Choose the model
 

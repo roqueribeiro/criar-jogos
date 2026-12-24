@@ -18,9 +18,8 @@ test('--projeto instala só na pasta atual, e opção desconhecida não instala 
   const d = pasta(t); assert.equal(node(path.join(RAIZ, 'instalar.mjs'), ['--projeto', '--sem-conferir'], { cwd: d }).codigo, 0); igual(path.join(d, '.claude/skills/criar-jogos'));
   const v = pasta(t); assert.equal(node(path.join(RAIZ, 'instalar.mjs'), ['--projetos'], { cwd: v }).codigo, 2); assert.deepEqual(readdirSync(v), []);
 });
-test('o ZIP do claude.ai tem a pasta no topo e os mesmos bytes', () => {
-  assert.equal(node(path.join(RAIZ, 'ferramentas/fazer-zip.mjs'), []).codigo, 0);
-  const z = readFileSync(path.join(RAIZ, 'dist/criar-jogos.zip')), nomes = []; let o = 0;
+test('o ZIP do claude.ai está em dia: pasta no topo e os mesmos bytes (se reprovar: yarn zip)', () => {
+  const z = readFileSync(path.join(RAIZ, 'criar-jogos.zip')), nomes = []; let o = 0;
   while (z.readUInt32LE(o) === 0x04034b50) {
     const t = z.readUInt32LE(o + 18), n = z.readUInt16LE(o + 26), nome = z.subarray(o + 30, o + 30 + n).toString(), dados = inflateRawSync(z.subarray(o + 30 + n, o + 30 + n + t));
     assert.ok(nome.startsWith('criar-jogos/')); assert.ok(dados.equals(readFileSync(path.join(SKILL, nome.slice(12)))), nome); nomes.push(nome.slice(12)); o += 30 + n + t;

@@ -146,5 +146,5 @@ O jogo expõe `window.__jogo` com `pronto` (verdadeiro quando a cena está pront
 | `yarn test` | roda os testes; sem algum programa, aquele teste é pulado |
 | `yarn conferir` | links, pares, referência, versão, dado pessoal e diagramas |
 | `yarn diagramas` | desenha os diagramas de novo |
-| `yarn zip` | monta `dist/criar-jogos.zip` |
+| `yarn zip` | monta `criar-jogos.zip`; rode depois de qualquer mudança na skill |
 | `python pagina/montar.py` | monta a página web em `dist/pagina` |
