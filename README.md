@@ -49,7 +49,7 @@ With **Node 22 or newer** and **Git**, in any terminal:
 npx github:roqueribeiro/criar-jogos
 ```
 
-It copies 27 text files to `~/.claude/skills/criar-jogos` and lists what is missing on your machine. It installs no program. Then open Claude Code and say your idea: *"I want to make a boat game in the rain"*. If the skill does not start by itself, type `/criar-jogos`.
+It copies 30 text files to `~/.claude/skills/criar-jogos` and lists what is missing on your machine. It installs no program. Then open Claude Code and say your idea: *"I want to make a boat game in the rain"*. If the skill does not start by itself, type `/criar-jogos`.
 
 Other ways in:
 
@@ -82,7 +82,7 @@ An image generator draws the references and writes the specification. You approv
 | Part | What it is |
 | --- | --- |
 | [`skills/criar-jogos/SKILL.md`](skills/criar-jogos/SKILL.md) | The rules, the path and the work rhythm. The only file Claude always reads |
-| [`referencias/`](skills/criar-jogos/referencias) | Chapters opened when their stage arrives: concept, assets, Blender, people, motion, sound, graphics, quality, mistakes, law, publishing |
+| [`referencias/`](skills/criar-jogos/referencias) | Chapters opened when their stage arrives: concept, assets, Blender, people, motion, sound, graphics, quality, judging, menus, fun, mistakes, law, publishing |
 | [`modelos/`](skills/criar-jogos/modelos) | Ready prompts, specification, acceptance tests and progress log |
 | [`scripts/`](skills/criar-jogos/scripts) | Programs that search, convert, record licences, measure and refuse |
 | [`pagina/`](pagina) | The source of the web page version of this skill |

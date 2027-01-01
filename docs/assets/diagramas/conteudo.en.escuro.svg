@@ -4,10 +4,10 @@
 <text x="32" y="68" font-size="15" font-weight="400" fill="#a9b8b5">Only SKILL.md is always read. The rest is opened when its stage arrives.</text>
 <rect x="32" y="160" width="250" height="118" rx="6" fill="#4d3b0c" stroke="#e9ae28" stroke-width="1.5"/>
 <text x="46" y="188" font-size="17" font-weight="700" fill="#eef2ef">SKILL.md</text>
-<text x="46" y="212" font-size="14" font-weight="400" fill="#a9b8b5">9 rules, the path</text>
+<text x="46" y="212" font-size="14" font-weight="400" fill="#a9b8b5">10 rules, the path</text>
 <text x="46" y="231" font-size="14" font-weight="400" fill="#a9b8b5">and the work rhythm</text>
 <rect x="400" y="96" width="688" height="74" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>
-<text x="414" y="124" font-size="17" font-weight="700" fill="#eef2ef">referencias/  12</text>
+<text x="414" y="124" font-size="17" font-weight="700" fill="#eef2ef">referencias/  15</text>
 <text x="414" y="148" font-size="14" font-weight="400" fill="#a9b8b5">chapters: concept, assets, Blender, people, motion, sound, graphics, law...</text>
 <polyline points="282,219 340,219 340,133 396,133" fill="none" stroke="#eef2ef" stroke-width="2" marker-end="url(#s)"/>
 <rect x="400" y="186" width="688" height="74" rx="6" fill="#1a302e" stroke="#4a6b66" stroke-width="1.5"/>

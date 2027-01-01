@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- New chapter `juiz.md`: one agent builds and another judges, how to write each game's criteria, and a ready prompt for the judge.
+- New chapter `menus.md`: menus, how to split the options, and the graphics levels.
+- New chapter `diversao.md`: goals, progression, pacing and how to test whether a game is fun.
+- The path in `SKILL.md` now points to them.
+
 ## 1.0.0
 
 First public version.

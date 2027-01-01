@@ -40,4 +40,4 @@ Não enfraqueça teste para ele passar. Se o teste está errado, diga por quê.
 
 ## Olho de fora
 
-No fim de cada marco, peça para um agente que não participou jogar e criticar, recebendo só o endereço e as referências, sem a sua opinião. Quem fez não enxerga mais.
+No fim de cada marco, peça para um agente que não participou jogar e criticar, recebendo só o endereço e as referências, sem a sua opinião. Quem fez não enxerga mais. Papéis, critérios e o pedido pronto estão em `juiz.md`.
