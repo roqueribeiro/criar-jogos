@@ -18,8 +18,9 @@ Fale no idioma da pessoa. Explique em palavras simples: muita gente que usa esta
 5. **Nada entra sem origem e licença.** Todo arquivo passa por `scripts/assets.mjs registrar`.
 6. **Quem clica em conta, senha, compra e aceite de termos é a pessoa.** Você manda a lista curta com links; ela baixa. Nunca digite senha nem aceite contrato por ela.
 7. **Pronto é jogado e olhado.** Rode o jogo, tire fotos das mesmas câmeras, abra cada uma e compare com a referência. Teste verde não prova que está bonito.
-8. **Diga a verdade sobre o que não testou.** Separe sempre: feito, medido, não verificado. Emulador de celular não mede celular.
-9. **Pergunte antes de instalar programa. Não publique, não compre e não envie asset licenciado para outro serviço** sem a pessoa pedir.
+8. **Um constrói, outro julga.** Critérios escritos antes, nota por critério, vista geral e a 1 metro. Quem fez não dá nota ao próprio trabalho.
+9. **Diga a verdade sobre o que não testou.** Separe sempre: feito, medido, não verificado. Emulador de celular não mede celular.
+10. **Pergunte antes de instalar programa. Não publique, não compre e não envie asset licenciado para outro serviço** sem a pessoa pedir.
 
 ## O caminho
 
@@ -28,12 +29,12 @@ Siga em ordem. Leia o arquivo de cada etapa quando chegar nela, não antes.
 | Etapa | O que sai dela | Leia |
 | --- | --- | --- |
 | 0. Máquina | tudo instalado, ou a lista do que falta | `referencias/instalacao.md`, script `conferir.mjs` |
-| 1. Conceito | 8 imagens aprovadas, uma por momento do jogo | `referencias/conceito.md`, `modelos/prompts.md` |
+| 1. Conceito | 8 imagens aprovadas, uma por momento do jogo, e os critérios de nota | `referencias/conceito.md`, `referencias/juiz.md`, `modelos/prompts.md` |
 | 2. Pacote | `ESPECIFICACAO.md`, dados e `aceite.csv` | `referencias/conceito.md`, `modelos/` |
 | 3. Assets | três candidatos por item, licença conferida, baixados | `referencias/assets.md`, `referencias/legal.md` |
 | 4. Marco A | um trecho curto, jogável, na qualidade final | `referencias/graficos.md`, `referencias/qualidade.md` |
-| 5. Marco B | a partida inteira, do menu ao resultado | `referencias/blender.md`, `referencias/personagens.md`, `referencias/movimento.md`, `referencias/som.md` |
-| 6. Marco C | acabamento, celular, carga rápida | `referencias/graficos.md`, `referencias/qualidade.md` |
+| 5. Marco B | a partida inteira, do menu ao resultado | `referencias/menus.md`, `referencias/diversao.md`, `referencias/blender.md`, `referencias/personagens.md`, `referencias/movimento.md`, `referencias/som.md` |
+| 6. Marco C | acabamento, celular, carga rápida | `referencias/menus.md`, `referencias/juiz.md`, `referencias/graficos.md`, `referencias/qualidade.md` |
 | 7. No ar | endereço público, créditos, licenças | `referencias/publicar.md`, `referencias/legal.md` |
 
 Antes de qualquer etapa, passe o olho em `referencias/erros.md`: são os erros que costumam custar dias.
@@ -61,7 +62,7 @@ Trabalhe em rodadas curtas, sem parar para pedir licença em cada passo:
 1. Escolha as **três maiores diferenças** entre o jogo e a referência.
 2. Corrija as três.
 3. Fotografe de novo, das mesmas câmeras, e meça luz (`scripts/luz.py`) e fluidez (`scripts/fotos.mjs`).
-4. Olhe as fotos lado a lado. Piorou alguma coisa? Volte.
+4. Olhe as fotos lado a lado e mande ao juiz (`referencias/juiz.md`). Piorou alguma coisa? Volte.
 5. Anote no `PROGRESSO.md`: o que mudou, a prova, o que falta, e qual foi a última versão que roda.
 6. Faça um commit local e siga para as próximas três. Enviar para o GitHub ou publicar, só quando a pessoa tiver pedido.
 

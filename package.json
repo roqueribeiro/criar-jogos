@@ -1,6 +1,6 @@
 {
   "name": "criar-jogos",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Skill do Claude para criar jogos 3D, da imagem de referência ao jogo publicado.",
   "license": "MIT",
   "type": "module",
