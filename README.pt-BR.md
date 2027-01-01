@@ -49,7 +49,7 @@ Com **Node 22 ou mais novo** e **Git**, em qualquer terminal:
 npx github:roqueribeiro/criar-jogos
 ```
 
-Ele copia 27 arquivos de texto para `~/.claude/skills/criar-jogos` e lista o que falta na sua máquina. Não instala programa nenhum. Depois abra o Claude Code e diga a sua ideia: *"quero criar um jogo de barco na chuva"*. Se a skill não entrar sozinha, digite `/criar-jogos`.
+Ele copia 30 arquivos de texto para `~/.claude/skills/criar-jogos` e lista o que falta na sua máquina. Não instala programa nenhum. Depois abra o Claude Code e diga a sua ideia: *"quero criar um jogo de barco na chuva"*. Se a skill não entrar sozinha, digite `/criar-jogos`.
 
 Outros caminhos:
 
@@ -82,7 +82,7 @@ Um gerador de imagem desenha as referências e escreve a especificação. Você 
 | Parte | O que é |
 | --- | --- |
 | [`skills/criar-jogos/SKILL.md`](skills/criar-jogos/SKILL.md) | As regras, o caminho e o ritmo de trabalho. O único arquivo que o Claude lê sempre |
-| [`referencias/`](skills/criar-jogos/referencias) | Capítulos abertos quando a etapa chega: conceito, assets, Blender, pessoas, movimento, som, gráficos, qualidade, erros, direitos, publicação |
+| [`referencias/`](skills/criar-jogos/referencias) | Capítulos abertos quando a etapa chega: conceito, assets, Blender, pessoas, movimento, som, gráficos, qualidade, juiz, menus, diversão, erros, direitos, publicação |
 | [`modelos/`](skills/criar-jogos/modelos) | Prompts prontos, especificação, testes de aceite e diário de progresso |
 | [`scripts/`](skills/criar-jogos/scripts) | Programas que buscam, convertem, registram licença, medem e reprovam |
 | [`pagina/`](pagina) | A fonte da versão desta skill em página web |
